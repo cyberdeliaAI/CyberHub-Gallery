@@ -16,9 +16,6 @@ Requires CyberHub 1.3.0 or newer. The ZIP attached to the
 [GitHub release](https://github.com/cyberdeliaAI/CyberHub-Gallery/releases/tag/v1.3.2)
 can also be imported manually through **Settings**.
 
-See [the upgrade and test guide](docs/performance/2026-09-28/TESTEN.md) for installation,
-checks with an existing large library and rollback to 1.2.14.
-
 ## Add images to a collection
 
 Click one thumbnail, then choose **Add to…** in the selection bar and pick a
